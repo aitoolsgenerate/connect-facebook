@@ -1,0 +1,17 @@
+name: Daily Facebook Auto-Post Cron
+
+on:
+  schedule:
+    # Runs every day at 09:00 UTC (adjust cron schedule as needed)
+    - cron: '0 9 * * *'
+  workflow_dispatch:
+
+jobs:
+  trigger-auto-post:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger scheduled and daily Facebook posts
+        run: |
+          curl -f -X POST "${{ secrets.APP_URL }}/api/cron/run" \
+            -H "Content-Type: application/json" \
+            -H "x-cron-secret: ${{ secrets.CRON_SECRET }}"

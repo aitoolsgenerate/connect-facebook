@@ -1,0 +1,6 @@
+{
+  "name": "Connect Facebook Tasks",
+  "description": "Automate daily Facebook Page posts, AI promotional images, comments, and WhatsApp call-to-action buttons on web and mobile.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
